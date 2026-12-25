@@ -269,12 +269,6 @@
 
 
 	////////////////////////////////////////////////////
-	// 12. Nice Select Js
-	$('select').niceSelect();
-	$('.tpd-select select').niceSelect();
-
-
-	////////////////////////////////////////////////////
 	// Active Class 
 	$('.tp-plan-4-item').on('mouseenter', function () {
 		$(this).addClass('active').parent().siblings().find('.tp-plan-4-item').removeClass('active');
@@ -730,6 +724,7 @@
 	// 13. year change slider js
 	$(function() {
 		$('.slider-for').slick({
+			rtl: document.documentElement.dir === 'rtl',
 			slidesToShow: 1,
 			slidesToScroll: 1,
 			arrows: false,
@@ -737,6 +732,7 @@
 			asNavFor: '.slider-nav'
 		});
 		$('.slider-nav').slick({
+			rtl: document.documentElement.dir === 'rtl',
 			slidesToShow: 3,
 			slidesToScroll: 1,
 			asNavFor: '.slider-for',
@@ -999,13 +995,6 @@
 			});
 		});
 	}
-
-	////////////////////////////////////////////////////
-	// 23. Date and time js
-	flatpickr("input[name='datetime-local']", {
-		dateFormat: "Y-m-d"
-	});
-
 
 	////////////////////////////////////////////////////
 	// 24. Calernder js
