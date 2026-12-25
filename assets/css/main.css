@@ -3958,6 +3958,7 @@ div.demo img {
 @media only screen and (max-width: 767px) {
   .tp-underline-shape-5 {
     width: 100%;
+    left: 0;
   }
 }
 .tp-underline-shape-6 {
@@ -7730,6 +7731,12 @@ body .ui-tooltip {
   background: var(--tp-common-white);
   box-shadow: 0 30px 70px 6px rgba(11, 6, 70, 0.08);
 }
+@media only screen and (max-width: 767px) {
+  .header-bottom__lang-submenu {
+    left: auto;
+    right: 0;
+  }
+}
 .header-bottom__lang-submenu li {
   list-style: none;
   margin-bottom: 7px;
@@ -8965,6 +8972,8 @@ body .ui-tooltip {
 .tp-megamenu-home-thumb img {
   width: 270px;
   height: 170px;
+  object-fit: cover;
+  object-position: center 25%;
   border-radius: 6px;
   -webkit-transition: all 0.3s 0s ease-out;
   -moz-transition: all 0.3s 0s ease-out;
@@ -11820,6 +11829,14 @@ a.social-yout {
   width: 100%;
   background: rgba(0, 0, 0, 0.4);
   z-index: -1;
+}
+@media only screen and (max-width: 767px) {
+  .tp-hero-bg.focus-60 {
+    background-position: 60% center;
+  }
+  .tp-hero-bg.focus-64 {
+    background-position: 64% center;
+  }
 }
 .tp-hero-wrapper {
   margin-left: 98px;
@@ -23351,6 +23368,16 @@ span.dark-border {
     width: 45%;
   }
 }
+.tp-our-mission-thumb.is-photo {
+  filter: none;
+}
+.tp-our-mission-thumb.is-photo img {
+  width: 100%;
+  max-width: 416px;
+  border-radius: 10px;
+  -webkit-transform: none;
+  transform: none;
+}
 .tp-our-mission-item {
   position: relative;
   border-radius: 10px;
@@ -24843,22 +24870,22 @@ span.dark-border {
   background-color: #333;
 }
 @media only screen and (min-width: 1200px) and (max-width: 1399px) {
-  .tp-admission-cta-box {
+  .tp-admission-cta-box, .tp-admission-cta-box2, .tp-admission-cta-box3, .tp-admission-cta-box4 {
     padding: 80px;
   }
 }
 @media only screen and (min-width: 992px) and (max-width: 1199px) {
-  .tp-admission-cta-box {
+  .tp-admission-cta-box, .tp-admission-cta-box2, .tp-admission-cta-box3, .tp-admission-cta-box4 {
     padding: 80px 30px;
   }
 }
 @media only screen and (min-width: 768px) and (max-width: 991px) {
-  .tp-admission-cta-box {
+  .tp-admission-cta-box, .tp-admission-cta-box2, .tp-admission-cta-box3, .tp-admission-cta-box4 {
     padding: 60px;
   }
 }
 @media only screen and (min-width: 576px) and (max-width: 767px), only screen and (max-width: 767px) {
-  .tp-admission-cta-box {
+  .tp-admission-cta-box, .tp-admission-cta-box2, .tp-admission-cta-box3, .tp-admission-cta-box4 {
     padding: 30px;
   }
 }
@@ -24874,6 +24901,11 @@ span.dark-border {
 }
 .tp-admission-cta-thumb img {
   border-radius: 8px;
+}
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .tp-admission-cta-thumb img {
+    width: 470px;
+  }
 }
 @media only screen and (min-width: 992px) and (max-width: 1199px), only screen and (min-width: 768px) and (max-width: 991px), only screen and (min-width: 576px) and (max-width: 767px), only screen and (max-width: 767px) {
   .tp-admission-cta-thumb img {
@@ -34360,6 +34392,14 @@ span.common-pale-purple {
 @media only screen and (min-width: 992px) and (max-width: 1199px), only screen and (min-width: 768px) and (max-width: 991px), only screen and (min-width: 576px) and (max-width: 767px), only screen and (max-width: 767px) {
   .tp-faq-quran-thumb-2 {
     margin-right: 0;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .tp-faq-quran-thumb-2 {
+    width: 62%;
+  }
+  .tp-faq-quran-thumb-2 img {
+    width: 100%;
   }
 }
 .tp-faq-quran-box .tpd-accordion {
